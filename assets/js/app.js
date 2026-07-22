@@ -32,7 +32,20 @@ else {
 //Mode
 const mode = document.getElementById("mode");
 
+
+// Load saved mode
+const savedMode = localStorage.getItem("kanoMode");
+
+if (savedMode) {
+    mode.value = savedMode;
+}
+
+
+// Change mode
 mode.addEventListener("change", function() {
+
+    localStorage.setItem("kanoMode", mode.value);
+
 
     if (mode.value === "school") {
         nextMove.textContent = "Maintain your foundations. Focus on your studies.";
