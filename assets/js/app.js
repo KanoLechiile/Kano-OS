@@ -27,3 +27,19 @@ else if (hour < 18) {
 else {
     nextMove.textContent = "Reflect, reset, and prepare for tomorrow.";
 }
+
+
+//Mode
+const mode = document.getElementById("mode");
+
+mode.addEventListener("change", function() {
+
+    if (mode.value === "school") {
+        nextMove.textContent = "Maintain your foundations. Focus on your studies.";
+    }
+
+    else {
+        nextMove.textContent = "Build yourself. Learn, grow, and explore.";
+    }
+
+});
