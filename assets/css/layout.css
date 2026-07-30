@@ -2,14 +2,13 @@
    KANO OS LAYOUT
    =================================== */
 
-
 /* ===================================
    APP CONTAINER
    =================================== */
 
 .app{
 
-    width:min(720px, 92vw);
+    width:min(720px,92vw);
 
     margin:0 auto;
 
@@ -19,10 +18,24 @@
 
     min-height:100vh;
 
-    overflow:hidden;
+    overflow:visible;
+
+    visibility:hidden;
+
+    opacity:0;
+
+    transition:
+        opacity 700ms var(--ease);
 
 }
 
+.app.active{
+
+    visibility:visible;
+
+    opacity:1;
+
+}
 
 /* ===================================
    HEADER
@@ -59,10 +72,9 @@ header p{
 
 .kano-grid{
 
-    position:absolute;
+    position:fixed;
 
     inset:0;
-
 
     background-image:
 
@@ -78,7 +90,6 @@ header p{
             transparent 1px
         );
 
-
     background-size:2rem 2rem;
 
     opacity:.18;
@@ -88,3 +99,10 @@ header p{
     z-index:-2;
 
 }
+
+
+
+
+    
+
+

@@ -475,3 +475,22 @@
     font-style:italic;
 
 }
+
+/* ===================================
+   BOOT TRANSITIONS
+   =================================== */
+
+.boot-screen{
+
+    transition:
+        opacity 700ms var(--ease);
+
+}
+
+
+.app{
+
+    transition:
+        opacity 700ms var(--ease);
+
+}

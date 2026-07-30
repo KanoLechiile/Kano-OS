@@ -1,0 +1,165 @@
+/* ===================================
+   KANO OS BOOT SCREEN
+   =================================== */
+
+.boot-screen{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:var(--void);
+
+    z-index:9999;
+
+    transition:
+        opacity 700ms var(--ease),
+        visibility 700ms var(--ease);
+
+}
+
+
+.boot-screen.hidden{
+
+    opacity:0;
+
+    visibility:hidden;
+
+    pointer-events:none;
+
+}
+
+
+
+/* ===================================
+   BOOT CONTENT
+   =================================== */
+
+.boot-quote{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    gap:24px;
+
+    max-width:700px;
+
+    padding:40px;
+
+}
+
+
+
+.boot-quote__greeting{
+
+    font-family:var(--font-ui);
+
+    font-size:.85rem;
+
+    letter-spacing:.35em;
+
+    text-transform:uppercase;
+
+    color:var(--fog);
+
+}
+
+
+
+.boot-quote__line{
+
+    width:60px;
+
+    height:1px;
+
+    background:
+    linear-gradient(
+        90deg,
+        var(--gold),
+        transparent
+    );
+
+}
+
+
+
+.boot-quote__text{
+
+    font-family:var(--font-display);
+
+    font-size:2.6rem;
+
+    line-height:1.2;
+
+    color:var(--bone);
+
+    max-width:18ch;
+
+}
+
+
+
+.boot-quote__author{
+
+    font-family:var(--font-display);
+
+    font-size:1.1rem;
+
+    font-style:italic;
+
+    color:var(--fog);
+
+}
+
+
+
+/* ===================================
+   ENTER BUTTON
+   =================================== */
+
+.kano-enter{
+
+    margin-top:30px;
+
+    padding:14px 30px;
+
+    border:1px solid var(--hairline);
+
+    border-radius:999px;
+
+    color:var(--bone);
+
+    background:transparent;
+
+    cursor:pointer;
+
+    transition:
+        background var(--normal) var(--ease),
+        border-color var(--normal) var(--ease),
+        transform var(--normal) var(--ease);
+
+}
+
+
+.kano-enter:hover{
+
+    background:rgba(212,175,55,.08);
+
+    border-color:var(--gold);
+
+    transform:translateY(-2px);
+
+}
