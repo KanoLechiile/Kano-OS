@@ -1,0 +1,477 @@
+/* ===================================
+   KANO OS COMPONENTS
+   =================================== */
+
+
+/* ===================================
+   CARD
+   =================================== */
+
+.card{
+
+    background: var(--surface);
+
+    border: 1px solid var(--hairline);
+
+    border-radius: 18px;
+
+    padding: 28px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow-soft);
+
+    transition:
+        transform var(--normal) var(--ease),
+        border-color var(--normal) var(--ease),
+        box-shadow var(--normal) var(--ease);
+
+}
+
+.card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-160px;
+    right:-160px;
+
+    width:320px;
+    height:320px;
+
+    border-radius:50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(212,175,55,.10),
+            transparent 70%
+        );
+
+    pointer-events:none;
+
+}
+
+.card:hover{
+
+    transform:translateY(-2px);
+
+    border-color:rgba(212,175,55,.18);
+
+    box-shadow:
+        var(--shadow-soft),
+        var(--shadow-gold);
+
+}
+
+
+/* ===================================
+   CARD HEADINGS
+   =================================== */
+
+.card h2{
+
+    margin:0;
+
+    font-family:var(--font-display);
+
+    font-size:2rem;
+
+    font-weight:500;
+
+    color:var(--bone);
+
+    letter-spacing:-0.02em;
+
+}
+
+.card h2::after{
+
+    content:"";
+
+    display:block;
+
+    width:36px;
+
+    height:1px;
+
+    margin-top:14px;
+
+    background:
+    linear-gradient(
+        90deg,
+        var(--gold),
+        transparent
+    );
+
+}
+
+
+
+/* ===================================
+   BOOT QUOTE
+   =================================== */
+
+.boot-quote{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    padding:60px 30px;
+
+}
+
+.boot-quote__greeting{
+
+    font-family:var(--font-ui);
+
+    font-size:.85rem;
+
+    letter-spacing:.28em;
+
+    text-transform:uppercase;
+
+    color:var(--fog);
+
+}
+
+.boot-quote__line{
+
+    width:40px;
+
+    height:1px;
+
+    margin:22px 0;
+
+    background:
+    linear-gradient(
+        90deg,
+        var(--gold),
+        transparent
+    );
+
+}
+
+.boot-quote__text{
+
+    font-family:var(--font-display);
+
+    font-size:2.2rem;
+
+    line-height:1.18;
+
+    max-width:18ch;
+
+    color:var(--bone);
+
+}
+
+.boot-quote__author{
+
+    margin-top:20px;
+
+    font-family:var(--font-display);
+
+    font-size:1.1rem;
+
+    font-style:italic;
+
+    color:var(--fog);
+
+}
+
+
+
+/* ===================================
+   PROGRESS LOADER
+   =================================== */
+
+.kano-progress{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:14px;
+
+    width:100%;
+
+    font-family:var(--font-ui);
+
+}
+
+
+.kano-progress-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-end;
+
+}
+
+
+.kano-progress-label{
+
+    font-size:13px;
+
+    color:var(--bone);
+
+}
+
+
+.kano-progress-value{
+
+    font-family:"JetBrains Mono", monospace;
+
+    font-size:28px;
+
+    letter-spacing:-0.04em;
+
+    color:var(--bone);
+
+}
+
+
+.kano-progress-value .percent-symbol{
+
+    font-size:14px;
+
+    color:var(--fog);
+
+    margin-left:2px;
+
+}
+
+.percent-symbol{
+
+    font-size:14px;
+
+    color:var(--fog);
+
+    margin-left:2px;
+
+}
+
+
+
+/* ---------- TRACK ---------- */
+
+.kano-progress-track{
+
+    position:relative;
+
+    height:2px;
+
+    overflow:hidden;
+
+    border-radius:999px;
+
+    background:var(--hairline);
+
+}
+
+
+
+/* ---------- FILL ---------- */
+
+.kano-progress-fill{
+
+    position:absolute;
+
+    inset:0 auto 0 0;
+
+    width:0%;
+
+    border-radius:999px;
+
+    background:
+    linear-gradient(
+        90deg,
+    var(--gold),
+    var(--gold-light),
+    var(--gold)
+
+    );
+
+    box-shadow:
+        0 0 10px rgba(247,228,121,.18);
+
+    transition:
+        width 600ms cubic-bezier(.22,1,.36,1);
+
+}
+
+
+
+/* ---------- MOVING SWEEP ---------- */
+
+.kano-progress-sweep{
+
+    position:absolute;
+
+    inset:0;
+
+    width:30%;
+
+    background:
+    linear-gradient(
+        90deg,
+        transparent,
+        var(--progress-highlight)
+        transparent
+    );
+
+    animation:
+        kano-sweep 2.8s linear infinite;
+
+}
+
+@keyframes kano-sweep{
+
+    from{
+
+        transform:translateX(-120%);
+
+    }
+
+    to{
+
+        transform:translateX(400%);
+
+    }
+
+}
+
+/* ===================================
+   HABITS
+   =================================== */
+
+.habit-card{
+
+    margin-bottom:20px;
+
+    padding:15px;
+
+}
+
+
+
+/* ===================================
+   TEMPLE / PILLARS
+   =================================== */
+
+.pillar{
+
+    margin-bottom:15px;
+
+}
+
+
+.pillar p{
+
+    margin-bottom:5px;
+
+}
+
+
+.pillar-bar{
+
+    height:12px;
+
+    background:var(--hairline);
+
+    border-radius:999px;
+
+    overflow:hidden;
+
+}
+
+
+.pillar-fill{
+
+    height:100%;
+
+    background:
+    linear-gradient(
+        90deg,
+        var(--gold),
+        var(--gold-light)
+    );
+
+    transition:
+    width 300ms var(--ease);
+
+}
+
+
+
+/* ===================================
+   METRICS
+   =================================== */
+
+.metric{
+
+    margin-bottom:20px;
+
+}
+
+
+.metric label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+}
+
+
+.metric input{
+
+    width:100%;
+
+}
+
+
+.metric span{
+
+    display:inline-block;
+
+    margin-top:5px;
+
+    font-family:var(--font-mono);
+
+    color:var(--gold-light);
+
+}
+
+
+
+/* ===================================
+   SUBTITLE
+   =================================== */
+
+.section-subtitle{
+
+    margin-top:-10px;
+
+    margin-bottom:18px;
+
+    font-size:.9rem;
+
+    color:var(--fog);
+
+    font-style:italic;
+
+}

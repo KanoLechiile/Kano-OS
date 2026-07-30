@@ -1,0 +1,265 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap");
+
+/* =====================================================
+   KANO OS
+   GLOBAL FOUNDATION
+   ===================================================== */
+
+
+
+/* =====================================================
+   RESET
+   ===================================================== */
+
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+html{
+    scroll-behavior:smooth;
+}
+
+
+body{
+
+    min-height:100vh;
+
+    background:
+        radial-gradient(
+            circle at top,
+            rgba(212,175,55,.03),
+            transparent 45%
+        ),
+        var(--void);
+
+    color:var(--bone);
+
+    font-family:var(--font-ui);
+
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+
+    overflow-x:hidden;
+
+    text-rendering:optimizeLegibility;
+}
+
+
+
+/* =====================================================
+   TYPOGRAPHY
+   ===================================================== */
+
+h1,
+h2,
+h3{
+
+    font-family:var(--font-display);
+
+    font-weight:500;
+
+    letter-spacing:-0.02em;
+
+    color:var(--bone);
+
+}
+
+
+h4,
+h5,
+h6{
+
+    font-family:var(--font-ui);
+
+    font-weight:600;
+
+    color:var(--bone);
+
+}
+
+
+p{
+
+    color:var(--fog);
+
+    line-height:1.7;
+
+}
+
+
+li{
+
+    color:var(--fog);
+
+    line-height:1.7;
+
+}
+
+
+label{
+
+    color:var(--fog);
+
+    font-size:.92rem;
+
+}
+
+
+button,
+input,
+textarea,
+select{
+
+    font:inherit;
+
+}
+
+
+.font-display{
+
+    font-family:var(--font-display);
+
+}
+
+
+.font-mono{
+
+font-family:var(--font-mono);
+
+}
+
+
+
+/* =====================================================
+   LINKS
+   ===================================================== */
+
+a{
+
+    color:inherit;
+
+    text-decoration:none;
+
+}
+
+
+
+/* =====================================================
+   MEDIA
+   ===================================================== */
+
+img,
+svg,
+video{
+
+    display:block;
+
+    max-width:100%;
+
+}
+
+
+
+/* =====================================================
+   BUTTONS
+   ===================================================== */
+
+button{
+
+    cursor:pointer;
+
+    border:none;
+
+    background:none;
+
+}
+
+
+
+/* =====================================================
+   SELECTION
+   ===================================================== */
+
+::selection{
+
+    background:var(--gold);
+
+    color:var(--void);
+
+}
+
+
+
+/* =====================================================
+   SCROLLBAR
+   ===================================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:var(--void);
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--hairline);
+
+    border-radius:999px;
+
+    transition:background var(--normal) var(--ease);
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--gold);
+
+}
+
+
+
+/* =====================================================
+   UTILITIES
+   ===================================================== */
+
+.hidden{
+
+    display:none !important;
+
+}
+
+
+.center{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+
+.text-center{
+
+    text-align:center;
+
+}
+
+
+.full-width{
+
+    width:100%;
+
+}
